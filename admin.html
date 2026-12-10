@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechWorld Admin Panel</title>
+
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <h1>TechWorld Admin</h1>
+    </header>
+
+    <main class="admin-container">
+
+        <div id="loginBox">
+    <h2>Admin Login</h2>
+
+    <input type="email" id="adminEmail" placeholder="Admin Email">
+
+    <input type="password" id="adminPassword" placeholder="Password">
+
+    <button id="loginBtn">Login</button>
+
+    <p id="loginMessage"></p>
+</div>
+
+        <h2>Admin Dashboard</h2>
+
+        <div id="dashboardStats"></div>
+
+        <h3>Customer Orders</h3>
+
+        <div id="ordersContainer">
+            Loading Orders...
+        </div>
+
+    </main>
+
+   <script type="module" src="admin.js"></script>
+
+</body>
+</html>
